@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Undangan Pernikahan Ilyas & Meysarah</title>
+  
+  <!-- Meta tags SEO -->
+  <meta name="description" content="Pernikahan Suci Ilyas & Meysarah. Minggu, 18 Oktober 2026. Kami menantikan kehadiran serta doa restu Bapak/Ibu/Saudara/i.">
+  <meta name="keywords" content="wedding invitation, undangan digital, Ilyas, Meysarah, nikah">
+  <meta name="author" content="Ilyas & Meysarah">
+  
+  <!-- Open Graph for Social Media Share -->
+  <meta property="og:title" content="Undangan Pernikahan Ilyas & Meysarah">
+  <meta property="og:description" content="Minggu, 18 Oktober 2026. Mengharap kehadiran serta doa restu Anda di hari bahagia kami.">
+  <meta property="og:image" content="assets/gallery_1.png">
+  <meta property="og:type" content="website">
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="scroll-locked">
+
+  <!-- Scroll Progress Bar Gold Line with Sakura Indicator -->
+  <div id="scroll-progress-container" class="scroll-progress-container">
+    <div id="scroll-progress-bar" class="scroll-progress-bar">
+      <div id="scroll-petal" class="scroll-petal-indicator"></div>
+    </div>
+  </div>
+
+  <!-- Preloader -->
+  <div id="preloader" class="preloader">
+    <div class="preloader-ring"></div>
+    <div class="preloader-text">Memuat Undangan...</div>
+  </div>
+
+  <!-- 0. Welcome Screen / Cover Overlay -->
+  <div id="welcome-screen" class="welcome-screen">
+    <div class="welcome-frame"></div>
+    <div class="welcome-content">
+      <img src="assets/wreath.png" alt="Wreath Ornament" class="welcome-wreath">
+      <p class="welcome-subtitle-top">The Wedding of</p>
+      <h2 class="welcome-couple-names">Ilyas<br>&amp;<br>Meysarah</h2>
+      
+      <div class="guest-invitation-box">
+        <p class="guest-label">Kepada Yth. Bapak/Ibu/Saudara/i:</p>
+        <h3 id="guest-name" class="guest-name">Kerabat &amp; Sahabat</h3>
+        <p class="guest-note">Kami Mengundang Anda untuk Hadir di Hari Bahagia Kami</p>
+      </div>
+
+      <button id="btn-open-invitation" class="btn-gold btn-open-invitation">
+        <i class="fas fa-envelope-open"></i> Buka Undangan
+      </button>
+    </div>
+  </div>
+
+  <!-- Traditional Japanese Shoji Door Transition Overlay -->
+  <div id="shoji-transition" class="shoji-transition">
+    <!-- Center Glow Line -->
+    <div class="shoji-glow"></div>
+    <!-- Left Sliding Door -->
+    <div class="shoji-door shoji-left">
+      <div class="shoji-lattice"></div>
+      <svg viewBox="0 0 150 300" preserveAspectRatio="none" style="position: absolute; bottom: 0; right: 0; width: 100%; height: 75%; pointer-events: none; opacity: 0.18;">
+        <!-- Silhouette of Japanese Pagoda/House Gate (left side) -->
+        <path d="M 150,300 L 150,150 L 120,150 L 120,170 L 100,170 L 100,300 Z" fill="#D4AF37" />
+        <path d="M 150,140 C 130,140 100,150 90,160 L 150,160 Z" fill="#D4AF37" />
+        <path d="M 150,120 C 120,120 80,135 70,145 L 150,145 Z" fill="#D4AF37" />
+        <!-- Cherry Blossom Branch -->
+        <path d="M 0,50 Q 50,80 100,40 T 150,90" fill="none" stroke="#D4AF37" stroke-width="2" />
+        <circle cx="30" cy="55" r="3.5" fill="#D4AF37" />
+        <circle cx="60" cy="73" r="4.5" fill="#D4AF37" />
+        <circle cx="85" cy="52" r="4" fill="#D4AF37" />
+        <circle cx="120" cy="65" r="5" fill="#D4AF37" />
+      </svg>
+    </div>
+    <!-- Right Sliding Door -->
+    <div class="shoji-door shoji-right">
+      <div class="shoji-lattice"></div>
+      <svg viewBox="0 0 150 300" preserveAspectRatio="none" style="position: absolute; bottom: 0; left: 0; width: 100%; height: 75%; pointer-events: none; opacity: 0.18;">
+        <!-- Silhouette of Japanese Pagoda/House Gate (right side) -->
+        <path d="M 0,300 L 0,150 L 30,150 L 30,170 L 50,170 L 50,300 Z" fill="#D4AF37" />
+        <path d="M 0,140 C 20,140 50,150 60,160 L 0,160 Z" fill="#D4AF37" />
+        <path d="M 0,120 C 30,120 70,135 80,145 L 0,145 Z" fill="#D4AF37" />
+        <!-- Cherry Blossom Branch -->
+        <path d="M 150,30 Q 100,60 50,20 T 0,70" fill="none" stroke="#D4AF37" stroke-width="2" />
+        <circle cx="120" cy="35" r="3.5" fill="#D4AF37" />
+        <circle cx="90" cy="53" r="4.5" fill="#D4AF37" />
+        <circle cx="65" cy="32" r="4" fill="#D4AF37" />
+        <circle cx="30" cy="45" r="5" fill="#D4AF37" />
+      </svg>
+    </div>
+    <!-- Center Seal/Ornament (fades out as doors open) -->
+    <div class="shoji-seal">
+      <img src="assets/wreath.png" alt="Wreath Ornament" class="shoji-seal-icon">
+      <div class="shoji-seal-text">Ilyas & Meysarah</div>
+    </div>
+  </div>
+
+  <!-- 1. Background Canvas for Falling Sakura Petals -->
+  <canvas id="sakura-canvas"></canvas>
+
+  <!-- 2. Background Music Floating Player Toggle -->
+  <button id="music-toggle" class="music-toggle-btn" aria-label="Toggle Music">
+    <div id="music-wave" class="music-wave">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <i class="fas fa-music"></i>
+  </button>
+
+  <!-- Main Content Wrap -->
+  <main>
+    
+    <!-- 3. Hero / Cover Section (100vh) -->
+    <section id="hero" class="hero-section">
+      <!-- Decorative Inner Gold Frame -->
+      <div class="hero-frame"></div>
+      
+      <div class="hero-content">
+        <!-- Golden floral wreath behind header -->
+        <img src="assets/wreath.png" alt="Wreath Ornament" class="hero-wreath">
+        
+        <p class="hero-subtitle-top">Save the Date</p>
+        <h1 class="hero-couple-names">Ilyas<br>&amp;<br>Meysarah</h1>
+        <p class="hero-subtitle-bottom">We Are Getting Married</p>
+        <p class="hero-date">Sunday, 18 October 2026</p>
+      </div>
+
+    </section>
+
+    <!-- 4. The Couple Section -->
+    <section id="couple">
+      <div class="section-header">
+        <p class="script-text">The Happy Couple</p>
+        <h2>Mempelai Pernikahan</h2>
+      </div>
+
+      <p class="couple-intro">
+        Maha Suci Allah SWT yang telah menciptakan makhluk-Nya berpasang-pasangan. Dengan memohon rahmat dan rida-Mu ya Allah, kami bermaksud menyelenggarakan syukuran pernikahan kami:
+      </p>
+
+      <div class="couple-cards-container">
+        <!-- Groom Card -->
+        <div class="couple-card">
+          <div class="image-arch-wrapper">
+            <img src="assets/groom.png" alt="Ilyas" class="couple-image">
+          </div>
+          <h3 class="couple-name">Ilyas</h3>
+          <a href="https://instagram.com" target="_blank" class="instagram-btn" rel="noopener">
+            <i class="fab fa-instagram"></i> [isi_username_instagram_anda]
+          </a>
+        </div>
+
+        <!-- Ampersand center decoration (desktop only/styled separately) -->
+        <div class="couple-ampersand">&amp;</div>
+
+        <!-- Bride Card -->
+        <div class="couple-card">
+          <div class="image-arch-wrapper">
+            <img src="assets/bride.png" alt="Meysarah" class="couple-image">
+          </div>
+          <h3 class="couple-name">Meysarah</h3>
+          <a href="https://instagram.com" target="_blank" class="instagram-btn" rel="noopener">
+            <i class="fab fa-instagram"></i> [isi_username_instagram_anda]
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4.5. Ayat & Doa Section -->
+    <section id="quote" class="quote-section">
+      <div class="section-header">
+        <p class="script-text">Ayat Suci</p>
+        <h2>Firman Allah SWT</h2>
+      </div>
+      <div class="quote-container">
+        <div class="quote-ornament"><i class="fas fa-quote-right"></i></div>
+        <p class="quote-arab">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ</p>
+        <p class="quote-latin">"Wa min āyātihī an khalaqa lakum min anfusikum azwājan litaskunū ilaihā wa ja'ala bainakum mawaddatan wa raḥmah, inna fī żālika la'āyātil liqaumiy yatafakkarūn"</p>
+        <p class="quote-translation">"Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang. Sungguh, pada yang demikian itu benar-benar terdapat tanda-tanda (kebesaran Allah) bagi kaum yang berpikir."</p>
+        <p class="quote-source">— Q.S. Ar-Rum: 21</p>
+      </div>
+    </section>
+
+    <!-- 4.6. Love Story Timeline Section -->
+    <section id="story" class="story-section">
+      <div class="section-header">
+        <p class="script-text">Our Love Story</p>
+        <h2>Perjalanan Cinta</h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-badge">
+            <i class="fas fa-heart"></i>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-image">
+              <img src="assets/gallery_1.png" alt="Pertemuan Pertama">
+            </div>
+            <div class="timeline-text">
+              <h3>Pertemuan Pertama</h3>
+              <p class="timeline-date">2019</p>
+              <p>Pertemuan pertama kami terjadi di sebuah acara kajian, di mana takdir mempertemukan dua insan yang kemudian saling melengkapi.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-badge">
+            <i class="fas fa-heart"></i>
+          </div>
+          <div class="timeline-content timeline-right">
+            <div class="timeline-text">
+              <h3>Menjalin Ta'aruf</h3>
+              <p class="timeline-date">2020 - 2022</p>
+              <p>Melalui proses ta'aruf yang penuh berkah, kami saling mengenal dan memahami satu sama lain dengan bimbingan keluarga.</p>
+            </div>
+            <div class="timeline-image">
+              <img src="assets/gallery_2.png" alt="Ta'aruf">
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-badge">
+            <i class="fas fa-heart"></i>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-image">
+              <img src="assets/gallery_3.png" alt="Lamaran">
+            </div>
+            <div class="timeline-text">
+              <h3>Lamaran</h3>
+              <p class="timeline-date">2023</p>
+              <p>Momen bahagia ketika keluarga kami bersatu dalam acara lamaran yang sederhana namun penuh khidmat dan haru.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-badge">
+            <i class="fas fa-heart"></i>
+          </div>
+          <div class="timeline-content timeline-right">
+            <div class="timeline-text">
+              <h3>Menuju Hari Pernikahan</h3>
+              <p class="timeline-date">18 Oktober 2026</p>
+              <p>Puncak dari perjalanan cinta kami, saatnya mengucapkan janji suci di hadapan Allah SWT, keluarga, dan para sahabat tercinta.</p>
+            </div>
+            <div class="timeline-image">
+              <img src="assets/gallery_4.png" alt="Pernikahan">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Event Details & Countdown Timer Section -->
+    <section id="details" class="details-section">
+      <div class="section-header">
+        <p class="script-text">Save the Date</p>
+        <h2>Waktu & Tempat</h2>
+      </div>
+
+      <div class="events-container">
+        
+        <!-- Live Countdown Timer -->
+        <div class="countdown-box">
+          <div class="countdown-title">Menuju Hari Bahagia</div>
+          <div class="timer-grid">
+            <div class="timer-unit">
+              <div id="days" class="timer-num">00</div>
+              <div class="timer-label">Hari</div>
+            </div>
+            <div class="timer-colon">:</div>
+            <div class="timer-unit">
+              <div id="hours" class="timer-num">00</div>
+              <div class="timer-label">Jam</div>
+            </div>
+            <div class="timer-colon">:</div>
+            <div class="timer-unit">
+              <div id="minutes" class="timer-num">00</div>
+              <div class="timer-label">Menit</div>
+            </div>
+            <div class="timer-colon">:</div>
+            <div class="timer-unit">
+              <div id="seconds" class="timer-num">00</div>
+              <div class="timer-label">Detik</div>
+            </div>
+          </div>
+          <div class="calendar-integration">
+            <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Pernikahan+Ahmad+Ilyas+%26+Meysarah&amp;dates=20261018T010000Z/20261018T070000Z&amp;details=Pernikahan+Suci+Ahmad+Ilyas+%26+Meysarah.+Akad+Nikah:+08:00+-+10:00+WIB.+Resepsi:+11:00+-+14:00+WIB.&amp;location=Masjid+Ramlie+Musofa+%26+Ballroom+Sunter+Lake+Hotel,+Jakarta&amp;sf=true&amp;output=xml" target="_blank" class="btn-calendar" rel="noopener">
+              <i class="far fa-calendar-plus"></i> Simpan Tanggal ke Kalender
+            </a>
+          </div>
+        </div>
+
+        <!-- Akad Nikah & Resepsi Cards -->
+        <div class="events-grid">
+          <!-- Akad Nikah Card -->
+          <div class="event-card">
+            <div class="event-icon-circle">
+              <i class="fas fa-ring"></i>
+            </div>
+            <h3>Akad Nikah</h3>
+            <ul class="event-details-list">
+              <li>
+                <i class="far fa-calendar-alt"></i>
+                <strong>Hari / Tanggal</strong>
+                <span>Minggu, 18 Oktober 2026</span>
+              </li>
+              <li>
+                <i class="far fa-clock"></i>
+                <strong>Waktu</strong>
+                <span>08:00 - 10:00 WIB</span>
+              </li>
+              <li>
+                <i class="fas fa-map-marker-alt"></i>
+                <strong>Tempat</strong>
+                <span>Masjid Ramlie Musofa</span>
+              </li>
+              <li>
+                <i class="fas fa-road"></i>
+                <strong>Alamat</strong>
+                <span>Jl. Danau Sunter Selatan Raya No. 1, Sunter Agung, Tanjung Priok, Kota Jakarta Utara</span>
+              </li>
+            </ul>
+            <div class="map-embed-wrapper">
+              <iframe src="https://maps.google.com/maps?q=Masjid+Ramlie+Musofa+Jakarta&output=embed" loading="lazy" allowfullscreen></iframe>
+            </div>
+            <div class="event-card-buttons">
+              <button class="btn-map-modal btn-gold" data-map="Masjid+Ramlie+Musofa+Jakarta">
+                <i class="fas fa-map-marked-alt"></i> Lihat Peta
+              </button>
+              <a href="https://maps.app.goo.gl/B9Z22hFvqC2WpS4T8" target="_blank" class="btn-gold btn-outline" rel="noopener">
+                <i class="fas fa-external-link-alt"></i> Buka Google Maps
+              </a>
+            </div>
+          </div>
+
+          <!-- Resepsi Card -->
+          <div class="event-card">
+            <div class="event-icon-circle">
+              <i class="fas fa-champagne-glasses"></i>
+            </div>
+            <h3>Resepsi Pernikahan</h3>
+            <ul class="event-details-list">
+              <li>
+                <i class="far fa-calendar-alt"></i>
+                <strong>Hari / Tanggal</strong>
+                <span>Minggu, 18 Oktober 2026</span>
+              </li>
+              <li>
+                <i class="far fa-clock"></i>
+                <strong>Waktu</strong>
+                <span>11:00 - 14:00 WIB</span>
+              </li>
+              <li>
+                <i class="fas fa-map-marker-alt"></i>
+                <strong>Tempat</strong>
+                <span>Ballroom Sunter Lake Hotel</span>
+              </li>
+              <li>
+                <i class="fas fa-road"></i>
+                <strong>Alamat</strong>
+                <span>Jl. Danau Sunter Utara, Sunter Agung, Tanjung Priok, Kota Jakarta Utara</span>
+              </li>
+            </ul>
+            <div class="map-embed-wrapper">
+              <iframe src="https://maps.google.com/maps?q=Sunlake+Waterfront+Resort+Jakarta&output=embed" loading="lazy" allowfullscreen></iframe>
+            </div>
+            <div class="event-card-buttons">
+              <button class="btn-map-modal btn-gold" data-map="Sunlake+Waterfront+Resort+Jakarta">
+                <i class="fas fa-map-marked-alt"></i> Lihat Peta
+              </button>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Sunlake+Waterfront+Resort+%26+Convention+Jakarta" target="_blank" class="btn-gold btn-outline" rel="noopener">
+                <i class="fas fa-external-link-alt"></i> Buka Google Maps
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 6. Pre-wedding Photo Gallery Section -->
+    <section id="gallery">
+      <div class="section-header">
+        <p class="script-text">Our Love Story</p>
+        <h2>Galeri Foto</h2>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="assets/gallery_1.png" alt="Ahmad Ilyas & Meysarah Gallery 1">
+          <div class="gallery-overlay">
+            <i class="fas fa-magnifying-glass-plus"></i>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/gallery_2.png" alt="Ahmad Ilyas & Meysarah Gallery 2">
+          <div class="gallery-overlay">
+            <i class="fas fa-magnifying-glass-plus"></i>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/gallery_3.png" alt="Ahmad Ilyas & Meysarah Gallery 3">
+          <div class="gallery-overlay">
+            <i class="fas fa-magnifying-glass-plus"></i>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/gallery_4.png" alt="Ahmad Ilyas & Meysarah Gallery 4">
+          <div class="gallery-overlay">
+            <i class="fas fa-magnifying-glass-plus"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox Modal for Photo Gallery -->
+    <div id="lightbox" class="lightbox-modal" role="dialog" aria-modal="true">
+      <div id="lightbox-img-wrapper" class="lightbox-content">
+        <span id="lightbox-close" class="lightbox-close">&times;</span>
+        <img id="lightbox-img" class="lightbox-img" src="" alt="Full Screen Preview">
+      </div>
+    </div>
+
+    <!-- Maps Modal for Location Preview -->
+    <div id="maps-modal" class="maps-modal" role="dialog" aria-modal="true">
+      <div class="maps-modal-content">
+        <span id="maps-modal-close" class="maps-modal-close">&times;</span>
+        <div class="maps-modal-body">
+          <iframe id="maps-modal-iframe" src="" loading="lazy" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+
+    <!-- 7. RSVP & Guest Wishes Section -->
+    <section id="rsvp">
+      <div class="section-header">
+        <p class="script-text">Share the Joy</p>
+        <h2>RSVP & Ucapan Doa</h2>
+      </div>
+
+      <div class="rsvp-wishes-wrapper">
+        <div class="rsvp-card">
+          <h3>Konfirmasi Kehadiran</h3>
+          <p class="rsvp-subtitle">Mohon konfirmasi kehadiran Anda melalui formulir di bawah ini</p>
+          
+          <form id="rsvp-form">
+            <div class="form-group">
+              <label for="rsvp-name">Nama Lengkap</label>
+              <input type="text" id="rsvp-name" class="form-control" placeholder="Masukkan nama lengkap Anda" required>
+            </div>
+
+            <div class="form-group">
+              <label>Konfirmasi Kehadiran</label>
+              <div class="attendance-pills">
+                <label class="attendance-pill-label">
+                  <input type="radio" name="attendance" value="yes" checked>
+                  <span class="attendance-pill-btn"><i class="fas fa-check"></i> Saya Akan Hadir</span>
+                </label>
+                <label class="attendance-pill-label">
+                  <input type="radio" name="attendance" value="no">
+                  <span class="attendance-pill-btn"><i class="fas fa-xmark"></i> Berhalangan Hadir</span>
+                </label>
+              </div>
+            </div>
+
+            <div id="guests-group" class="form-group show">
+              <label for="rsvp-guests">Jumlah Tamu</label>
+              <select id="rsvp-guests" class="form-control" required>
+                <option value="1" selected>1 Orang</option>
+                <option value="2">2 Orang</option>
+                <option value="3">3 Orang</option>
+                <option value="4">4 Orang</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="rsvp-wishes">Ucapan Doa & Harapan</label>
+              <textarea id="rsvp-wishes" class="form-control" placeholder="Tulis ucapan selamat dan doa terbaik Anda untuk kedua mempelai" required></textarea>
+            </div>
+
+            <div class="form-group" style="margin-bottom: 0;">
+              <button type="submit" class="btn-gold">
+                <i class="far fa-paper-plane"></i> Kirim Konfirmasi
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <div class="wishes-card">
+          <h3>Ucapan Doa Restu</h3>
+          <p class="wishes-subtitle">Pesan doa & harapan dari para kerabat dan sahabat tercinta</p>
+          
+          <div id="wishes-wall" class="wishes-wall">
+            <div class="wishes-empty">Sedang memuat ucapan doa...</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7.5. Digital Gift Section -->
+    <section id="gift" class="gift-section">
+      <div class="section-header">
+        <p class="script-text">Wedding Gift</p>
+        <h2>Kado Digital</h2>
+      </div>
+      
+      <p class="gift-intro">
+        Doa restu Anda merupakan karunia terindah bagi kami. Namun, apabila Anda ingin memberikan tanda kasih kepada kami, Anda dapat mengirimkannya melalui rekening di bawah ini:
+      </p>
+
+      <div class="gift-cards-container">
+        <!-- Bank BCA Card -->
+        <div class="gift-card">
+          <div class="gift-card-shine"></div>
+          <div class="gift-card-header">
+            <span class="bank-name">BANK BCA</span>
+            <i class="fas fa-credit-card"></i>
+          </div>
+          <div class="card-chip"></div>
+          <!-- GANTI: isi nomor rekening BCA asli Anda -->
+          <div class="gift-account-number">[NO REKENING BCA]</div>
+          <div class="gift-account-name">Ilyas</div>
+          <button class="btn-copy" data-account="[NO REKENING BCA]" data-bank="BCA">
+            <i class="far fa-copy"></i> Salin No. Rekening
+          </button>
+        </div>
+
+        <!-- Bank Mandiri Card -->
+        <div class="gift-card">
+          <div class="gift-card-shine"></div>
+          <div class="gift-card-header">
+            <span class="bank-name">BANK MANDIRI</span>
+            <i class="fas fa-credit-card"></i>
+          </div>
+          <div class="card-chip"></div>
+          <!-- GANTI: isi nomor rekening Mandiri asli Anda -->
+          <div class="gift-account-number">[NO REKENING MANDIRI]</div>
+          <div class="gift-account-name">Meysarah</div>
+          <button class="btn-copy" data-account="[NO REKENING MANDIRI]" data-bank="Mandiri">
+            <i class="far fa-copy"></i> Salin No. Rekening
+          </button>
+        </div>
+
+        <!-- QRIS Digital Card -->
+        <div class="gift-card gift-card-qris">
+          <div class="gift-card-shine"></div>
+          <div class="gift-card-header">
+            <span class="bank-name">QRIS DIGITAL</span>
+            <i class="fas fa-qrcode"></i>
+          </div>
+          <div class="qris-image-wrapper">
+            <img src="assets/qris.png" alt="QRIS Code Ilyas & Meysarah" class="qris-image">
+          </div>
+          <div class="gift-account-name" style="text-align: center; margin-top: 15px; margin-bottom: 15px;">Ilyas & Meysarah</div>
+          <a href="assets/qris.png" download="QRIS_Wedding_Ilyas_Meysarah.png" class="btn-copy btn-download-qris" style="text-decoration: none;">
+            <i class="fas fa-download"></i> Unduh QRIS
+          </a>
+        </div>
+      </div>
+      
+      <!-- Toast Notification Structure -->
+      <div id="toast-notification" class="toast-notification">
+        <i class="fas fa-circle-check"></i> <span id="toast-message">Nomor rekening berhasil disalin!</span>
+      </div>
+    </section>
+
+    <!-- 8. Footer Section -->
+    <footer class="footer-section">
+      <img src="assets/wreath.png" alt="Wreath Ornament" class="footer-wreath">
+      <h2>Terima Kasih</h2>
+      <p class="footer-text">
+        Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu bagi pernikahan kami.
+      </p>
+      <p class="footer-text-subtitle">
+        Ilyas & Meysarah
+      </p>
+      <button id="btn-whatsapp-share" class="btn-whatsapp-share">
+        <i class="fab fa-whatsapp"></i> Bagikan Undangan
+      </button>
+      <div class="footer-copyright">
+        &copy; 2026 Ilyas & Meysarah. All Rights Reserved. Made with ♥ for the Happy Couple.
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- Admin RSVP Panel (hidden, activated via ?admin=true) -->
+  <div id="admin-panel" class="admin-panel">
+    <div class="admin-panel-header">
+      <h2><i class="fas fa-user-shield"></i> Panel Admin — Data RSVP</h2>
+      <div class="admin-actions">
+        <span id="admin-count" class="admin-count">0 tamu</span>
+        <button id="btn-export-rsvp" class="admin-btn"><i class="fas fa-copy"></i> Salin Data</button>
+        <button id="btn-close-admin" class="admin-btn admin-btn-close"><i class="fas fa-times"></i> Tutup</button>
+      </div>
+    </div>
+    <div class="admin-panel-body">
+      <table id="admin-table" class="admin-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Nama</th>
+            <th>Kehadiran</th>
+            <th>Jumlah Tamu</th>
+            <th>Ucapan</th>
+            <th>Waktu</th>
+          </tr>
+        </thead>
+        <tbody id="admin-tbody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- --- GSAP Libraries via CDN --- -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+  <!-- Floating Back to Top Button -->
+  <button id="btn-back-to-top" class="btn-back-to-top" aria-label="Kembali ke atas">
+    <i class="fas fa-chevron-up"></i>
+    <div class="back-to-top-petal"></div>
+  </button>
+
+  <!-- --- Main Javascript --- -->
+  <script src="script.js"></script>
+
+</body>
+</html>
